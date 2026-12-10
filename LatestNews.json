@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastUpdated": 1796819622,
+  "lastUpdated": 1796875233,
   "source": "lodestonenews.com",
   "maintenance": null,
   "lastMaintenance": {
@@ -16,13 +16,6 @@
       "end": 1803384000,
       "endNote": "Until Patch 8.0",
       "url": "https://na.finalfantasyxiv.com/lodestone/special/keybound_brawler/",
-      "category": "seasonal"
-    },
-    {
-      "title": "FINAL FANTASY XIV & FINAL FANTASY XVI Crossover Event: The Path Infernal",
-      "start": 1794988800,
-      "end": 1796828340,
-      "url": "https://na.finalfantasyxiv.com/lodestone/special/ffxvi/e86ytg2ko3",
       "category": "seasonal"
     },
     {
