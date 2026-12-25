@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastUpdated": 1798176787,
+  "lastUpdated": 1798205289,
   "source": "lodestonenews.com",
   "maintenance": null,
   "lastMaintenance": {
@@ -30,6 +30,13 @@
       "start": 1797494400,
       "end": 1798729140,
       "url": "https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td",
+      "category": "seasonal"
+    },
+    {
+      "title": "Heavensturn 2027 - Sweet dreams, yesteryear!",
+      "start": 1798729200,
+      "end": 1800284340,
+      "url": "https://na.finalfantasyxiv.com/lodestone/special/2027/Heavensturn/4rj8dnb7sb",
       "category": "seasonal"
     }
   ],
