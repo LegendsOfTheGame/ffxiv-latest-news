@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastUpdated": 1798712931,
+  "lastUpdated": 1798742053,
   "source": "lodestonenews.com",
   "maintenance": null,
   "lastMaintenance": {
@@ -26,13 +26,6 @@
       "category": "seasonal"
     },
     {
-      "title": "Starlight Celebration 2026 - A Sleigh Ride to Remember",
-      "start": 1797494400,
-      "end": 1798729140,
-      "url": "https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td",
-      "category": "seasonal"
-    },
-    {
       "title": "Heavensturn 2027 - Sweet dreams, yesteryear!",
       "start": 1798729200,
       "end": 1800284340,
@@ -40,5 +33,11 @@
       "category": "seasonal"
     }
   ],
-  "lastEvent": null
+  "lastEvent": {
+    "title": "Starlight Celebration Begins December 17!",
+    "start": 1797494400,
+    "end": 1798729140,
+    "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/e49cb16993867b4bea7624e0ffe3a94a7fd3aca8",
+    "category": "seasonal"
+  }
 }
